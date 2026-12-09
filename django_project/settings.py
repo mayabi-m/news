@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "accounts", #new app
 ]
 
 MIDDLEWARE = [
@@ -125,3 +126,6 @@ MAILERS = {
         "BACKEND": "django.core.mail.backends.console.EmailBackend",
     },
 }
+
+#custom user model
+AUTH_USER_MODEL = "accounts.CustomUser"
