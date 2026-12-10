@@ -43,7 +43,10 @@ INSTALLED_APPS = [
     #new app
     "accounts", 
     "pages",
+    "articles",
 ]
+TIME_ZONE = "Africa/Nairobi"
+
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",

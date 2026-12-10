@@ -1,12 +1,10 @@
-<!-- templates/base.html -->
 
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>{% block title %}Newspaper App{% endblock title %}</title>
 
@@ -26,15 +24,23 @@
         <div class="container">
             <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
 
-                <a class="navbar-brand" href="{% url 'home' %}">
+                <a class="navbar-brand me-3" href="{% url 'home' %}">
                     Newspaper
                 </a>
 
                 <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
 
+                    <li>
+                        <a href="{% url 'article_list' %}"
+                           class="nav-link px-2 link-dark">
+                            Articles
+                        </a>
+                    </li>
+
                     {% if user.is_authenticated %}
                         <li>
-                            <a href="#" class="nav-link px-2 link-dark">
+                            <a href="{% url 'article_new' %}"
+                               class="nav-link px-2 link-dark">
                                 + New
                             </a>
                         </li>
@@ -58,7 +64,8 @@
                             aria-labelledby="dropdownUser1">
 
                             <li>
-                                <a class="dropdown-item" href="{% url 'password_change' %}">
+                                <a class="dropdown-item"
+                                   href="{% url 'password_change' %}">
                                     Change password
                                 </a>
                             </li>
@@ -79,11 +86,13 @@
                 {% else %}
 
                     <div class="text-end">
-                        <a href="{% url 'login' %}" class="btn btn-outline-primary me-2">
+                        <a href="{% url 'login' %}"
+                           class="btn btn-outline-primary me-2">
                             Log In
                         </a>
 
-                        <a href="{% url 'signup' %}" class="btn btn-primary">
+                        <a href="{% url 'signup' %}"
+                           class="btn btn-primary">
                             Sign Up
                         </a>
                     </div>
