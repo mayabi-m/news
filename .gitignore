@@ -1,9 +1,31 @@
-# Virtual environment
+
+# Virtual environments
 env/
 
-# Python cache
+# Python cache files
 __pycache__/
 *.py[cod]
 
 # SQLite database
 *.sqlite3
+*.sqlite3-journal
+
+# Environment variables
+.env
+
+# Collected static files
+staticfiles/
+
+# Git metadata
+.git/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
